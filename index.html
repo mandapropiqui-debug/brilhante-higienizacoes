@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Brilhante Higienizações | Higienização de sofá, colchão e cadeiras em Teresina</title>
+<meta name="description" content="Higienização e impermeabilização de sofás, colchões, cadeiras, tapetes, cortinas, carros e cadeirinhas, com atendimento a domicílio em Teresina-PI. Peça seu orçamento pelo WhatsApp.">
+<meta name="theme-color" content="#032227">
+<link rel="preload" href="fonts/exo-2-latin-wght-italic.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":["LocalBusiness","HomeAndConstructionBusiness"],"name":"Brilhante Higienizações","description":"Higienização e impermeabilização profissional de estofados, com atendimento a domicílio em Teresina-PI.","telephone":"+55 86 98132-0446","url":"https://wa.me/5586981320446","sameAs":["https://www.instagram.com/brilhante_higienizacoes/","https://www.instagram.com/paulobrilhante/"],"address":{"@type":"PostalAddress","streetAddress":"Av. Aquiles Wall Ferraz, 23, Campestre","addressLocality":"Teresina","addressRegion":"PI","postalCode":"64053-500","addressCountry":"BR"},"geo":{"@type":"GeoCoordinates","latitude":-5.0701663,"longitude":-42.7539786},"areaServed":{"@type":"City","name":"Teresina"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","reviewCount":"25"},"hasOfferCatalog":{"@type":"OfferCatalog","name":"Serviços","itemListElement":["Higienização de sofá e poltrona","Higienização de colchão","Higienização de cadeiras","Higienização de tapete e carpete","Higienização de cortina","Higienização interna veicular","Higienização de cadeirinha de bebê","Impermeabilização de estofados"].map(function(n){return {"@type":"Offer","itemOffered":{"@type":"Service","name":n}}})}},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Precisa levar o sofá até vocês?","acceptedAnswer":{"@type":"Answer","text":"Não. O atendimento é a domicílio em Teresina: a equipe vai até você."}},
+{"@type":"Question","name":"Como é a limpeza?","acceptedAnswer":{"@type":"Answer","text":"É semisseca: a água serve só para diluir os produtos. Os passos são aspiração, aplicação dos produtos, esfregação e remoção de manchas, enxágue e preparação para a secagem, com pré-secagem por soprador."}},
+{"@type":"Question","name":"Vocês limpam carro e cadeirinha de bebê?","acceptedAnswer":{"@type":"Answer","text":"Sim. Higienização interna veicular, banco de couro com hidratação, motor e chuva ácida, oxi-sanitização e cadeirinha de bebê."}},
+{"@type":"Question","name":"O que é a impermeabilização?","acceptedAnswer":{"@type":"Answer","text":"É a aplicação de produtos que protegem as fibras do tecido para que líquidos fiquem por cima, dando mais tempo para limpar."}},
+{"@type":"Question","name":"Atendem empresas?","acceptedAnswer":{"@type":"Answer","text":"Sim: cadeiras de auditório, carpetes de clínicas e escritórios, restaurantes e também colchões de fazendas e chácaras."}},
+{"@type":"Question","name":"Como peço o orçamento?","acceptedAnswer":{"@type":"Answer","text":"Pelo WhatsApp (86) 98132-0446. Conte o problema, a peça e o bairro, e envie uma foto."}}]}]}
+</script>
+<style>
+@font-face{font-family:Exo;src:url(fonts/exo-2-latin-wght-italic.woff2) format("woff2");font-weight:100 900;font-style:italic;font-display:swap}
+@font-face{font-family:Inst;src:url(fonts/instrument-sans-latin-wght-normal.woff2) format("woff2");font-weight:400 700;font-display:swap}
+:root{--pe:#032227;--tq:#10ACC5;--br:#fff;--sf:#f1f7f8;--tx:#03262c;--r:34px}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{font-family:Inst,system-ui,sans-serif;background:var(--pe);color:var(--br);overflow-x:hidden;font-size:16px;line-height:1.45}
+body.lock{overflow:hidden;height:100svh}
+img{display:block;max-width:100%}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:480px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:Exo,Inst,sans-serif;font-style:italic;line-height:1.02;letter-spacing:-.01em}
+h2{font-size:clamp(32px,9.4vw,44px);margin-bottom:10px}
+.t{font-weight:200}.b{font-weight:900}
+.lead{opacity:.8;margin-bottom:22px;max-width:36ch}
+.lead.s{margin-top:-2px}
+/* seções */
+section{position:relative;padding:68px 0 74px;border-radius:var(--r) var(--r) 0 0;margin-top:calc(var(--r) * -1);overflow:hidden}
+section.dk{background:var(--pe);color:var(--br)}
+section.lt{background:var(--br);color:var(--tx)}
+section.sf{background:var(--sf);color:var(--tx)}
+.kick{font:italic 700 15px/1 Exo;letter-spacing:0;color:var(--tq);margin-bottom:12px}
+/* entradas: chegam desfocadas e sem cor, ganham nitidez */
+.rv{opacity:0;filter:blur(10px) saturate(0);transform:translateY(18px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),filter 1s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;filter:none;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+/* gate */
+#gate{position:fixed;inset:0;z-index:100;background:var(--pe);display:grid;place-items:center;transition:clip-path 1s cubic-bezier(.7,0,.2,1);clip-path:inset(0 0 0 0 round 0 0 0 0);overflow:hidden}
+#gate.go{clip-path:inset(0 0 100% 0 round 0 0 46px 46px)}
+#gate::before,#gate::after{content:"";position:absolute;width:90vmax;height:90vmax;border-radius:50%;background:radial-gradient(circle,rgba(16,172,197,.2),rgba(16,172,197,0) 62%);animation:gdrift 14s ease-in-out infinite alternate}
+#gate::before{left:-45vmax;top:-30vmax}
+#gate::after{right:-50vmax;bottom:-40vmax;animation-duration:18s;animation-direction:alternate-reverse}
+@keyframes gdrift{to{transform:translate(18vmax,12vmax) scale(1.15)}}
+#gate .core{text-align:center;padding:0 22px;position:relative;z-index:1;margin-top:-6vh}
+#gate .core img{width:min(84vw,370px);margin:0 auto 16px;transition:transform 1.1s cubic-bezier(.2,.9,.2,1)}
+#gate h1{font-size:clamp(50px,15vw,70px);white-space:nowrap}
+#gate h1 span{display:inline-block;transition:transform .9s cubic-bezier(.2,.9,.2,1)}
+#gate p{margin-top:8px;opacity:.85;font-size:15.5px}
+#gate .ln{display:block;width:0;height:4px;border-radius:4px;background:var(--tq);margin:16px auto 0;transition:width 1s cubic-bezier(.2,.9,.2,1) .15s}
+#gate.clean .core img{transform:scale(1.07)}
+#gate.clean h1 .b{transform:scale(1.1) rotate(-2deg)}
+#gate.clean .ln{width:132px}
+#fog{position:absolute;inset:0;width:100%;height:100%;z-index:2;touch-action:none}
+#sq{position:absolute;left:-4%;right:-4%;top:-26px;height:26px;z-index:3;opacity:0;pointer-events:none;border-radius:8px;background:linear-gradient(#fff 0 62%,var(--tq) 62% 100%)}
+#sq::after{content:"";position:absolute;left:50%;top:-34px;width:18px;height:40px;margin-left:-9px;border-radius:9px 9px 0 0;background:#fff}
+#skip{position:absolute;z-index:4;left:50%;bottom:calc(env(safe-area-inset-bottom) + 34px);transform:translateX(-50%);border:1.5px solid rgba(255,255,255,.85);border-radius:999px;padding:13px 26px;font-weight:600;font-size:14.5px;transition:opacity .4s;color:#fff;background:rgba(3,34,39,.35)}
+#hint{position:absolute;z-index:3;left:0;right:0;bottom:calc(env(safe-area-inset-bottom) + 104px);text-align:center;font:italic 800 21px/1 Exo;color:#fff;pointer-events:none;opacity:0;transform:translateY(8px);transition:opacity .6s,transform .6s}
+#hint b{font-weight:200}
+#hint.on{opacity:1;transform:none;animation:pulse 2s ease-in-out .6s infinite}
+@keyframes pulse{50%{opacity:.5}}
+/* menu */
+#menu{position:fixed;z-index:60;top:calc(env(safe-area-inset-top) + 12px);left:50%;transform:translate(-50%,-140%);display:flex;gap:2px;padding:6px;border-radius:20px;background:rgba(3,34,39,.55);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);transition:transform .8s cubic-bezier(.2,.8,.2,1);width:max-content;max-width:calc(100vw - 20px)}
+#menu.on{transform:translate(-50%,0)}
+#menu a{display:grid;place-items:center;width:44px;height:44px;border-radius:14px;color:rgba(255,255,255,.7);transition:background .5s,color .5s}
+#menu a svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#menu a.act{background:rgba(255,255,255,.95);color:var(--pe)}
+/* links */
+#links{padding-top:96px}
+#links .logo{width:min(70vw,290px);margin-bottom:22px}
+.big{display:flex;align-items:center;gap:14px;width:100%;padding:18px 20px;border-radius:22px;background:linear-gradient(110deg,var(--tq),#1fc4de 50%,var(--tq));background-size:220% 100%;animation:slide 5s linear infinite;color:var(--pe);font-weight:700;font-size:17px;position:relative;overflow:hidden}
+@keyframes slide{to{background-position:-220% 0}}
+.big svg{width:26px;height:26px;flex:none}
+.big small{display:block;font-weight:500;font-size:12.5px;opacity:.75}
+.big::after{content:"";position:absolute;right:18px;top:50%;width:10px;height:10px;border:2px solid var(--pe);border-left:0;border-bottom:0;transform:translateY(-50%) rotate(45deg)}
+.big.alt{background:transparent;border:1.5px solid rgba(255,255,255,.35);color:var(--br);animation:none;margin-top:10px}
+.big.alt::after{border-color:#fff}
+.big:active{transform:scale(.985)}
+.wipe-line{height:3px;margin:22px 0 4px;border-radius:3px;background:linear-gradient(90deg,transparent,var(--tq),#fff,var(--tq),transparent);background-size:200% 100%;animation:slide 3.2s linear infinite;opacity:.8}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chip{padding:8px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.28);font-size:13.5px}
+/* serviços */
+.svgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+.sv{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:1/1.12;text-align:left;background:var(--pe)}
+.sv img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:blur(7px) saturate(.15) brightness(.85);transform:scale(1.08);transition:filter 1.2s cubic-bezier(.2,.7,.2,1),transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.sv.in img{filter:none;transform:scale(1)}
+.sv span{position:absolute;left:0;right:0;bottom:0;padding:34px 14px 13px;font:italic 800 19px/1.05 Exo;color:#fff;background:linear-gradient(transparent,rgba(3,34,39,.86))}
+.sv i{position:absolute;right:10px;top:10px;width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.92);display:grid;place-items:center}
+.sv i svg{width:17px;height:17px;fill:none;stroke:var(--pe);stroke-width:2;stroke-linecap:round}
+.sv.wide{grid-column:1/3;aspect-ratio:2/1.05}
+.sv:active{transform:scale(.985)}
+/* triagem */
+#tri{padding-top:78px}
+.card{background:rgba(255,255,255,.06);border-radius:26px;padding:20px 18px 22px;border:1px solid rgba(255,255,255,.1)}
+.bars{display:flex;gap:6px;margin-bottom:16px}
+.bars i{flex:1;height:5px;border-radius:5px;background:rgba(255,255,255,.18);position:relative;overflow:hidden}
+.bars i::after{content:"";position:absolute;inset:0;background:var(--br);transform:translateX(-101%);transition:transform .7s cubic-bezier(.7,0,.2,1)}
+.bars i.on::after{transform:none}
+.qt{font:italic 800 24px/1.05 Exo;margin-bottom:4px}.qt em{font-weight:200;font-style:italic}
+.qs{font-size:13.5px;opacity:.7;margin-bottom:14px}
+.opts{display:grid;gap:8px}
+.op{display:flex;align-items:center;gap:10px;padding:13px 15px;border-radius:15px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);text-align:left;font-size:15px;transition:background .3s,border-color .3s,transform .2s}
+.op::before{content:"";flex:none;width:18px;height:18px;border-radius:50%;border:1.8px solid rgba(255,255,255,.5);transition:all .3s}
+.op.sel{background:rgba(16,172,197,.2);border-color:var(--tq)}
+.op.sel::before{background:var(--tq);border-color:var(--tq);box-shadow:inset 0 0 0 4px var(--pe)}
+.op:active{transform:scale(.99)}
+.qty{display:flex;align-items:center;gap:8px;margin:2px 0 4px 28px;font-size:13px;opacity:.9}
+.qty button{width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.4);font-size:18px;line-height:1}
+.qty b{min-width:22px;text-align:center}
+.fld{width:100%;padding:14px 15px;border-radius:15px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.07);color:#fff;font:inherit;outline:0;margin-bottom:12px}
+.fld::placeholder{color:rgba(255,255,255,.5)}
+.fld:focus{border-color:var(--tq)}
+.days{display:flex;flex-wrap:wrap;gap:7px}
+.days .op{padding:10px 13px;font-size:14px}
+.days .op::before{display:none}
+.nav{display:flex;justify-content:space-between;align-items:center;margin-top:16px;min-height:46px}
+.nx{padding:13px 22px;border-radius:999px;background:var(--br);color:var(--pe);font-weight:700;transition:opacity .3s}
+.nx[disabled]{opacity:.3}
+.bk{opacity:.7;font-size:14px;padding:10px 6px}
+#triBox{min-height:430px}
+.tag{position:relative;margin:6px 4px 0;padding:22px 20px 20px;background:#fff;color:var(--tx);border-radius:10px 26px 10px 26px;transform:rotate(-1.4deg);outline:2px dashed var(--tq);outline-offset:-9px;animation:tagIn .9s cubic-bezier(.2,.9,.2,1)}
+@keyframes tagIn{from{opacity:0;transform:rotate(4deg) translateY(30px) scale(.94)}}
+.tag::before,.tag::after{content:"";position:absolute;width:14px;height:14px;border-radius:50%;background:var(--pe);top:50%;margin-top:-7px}
+.tag::before{left:-7px}.tag::after{right:-7px}
+.tag h3{font-size:25px;margin-bottom:8px;color:var(--pe)}
+.tag dl{display:grid;grid-template-columns:auto 1fr;gap:5px 12px;font-size:14.5px;margin:10px 0 14px}
+.tag dt{font-weight:700;color:var(--tq)}
+.tag .case{display:flex;gap:12px;align-items:center;padding:10px;border-radius:14px;background:var(--sf);margin-bottom:14px;font-size:13px}
+.tag .case img{width:74px;height:74px;border-radius:10px;object-fit:cover;flex:none}
+.tag .big{font-size:16px}
+.tag .rs{display:block;margin:12px auto 0;font-size:13px;color:#4a6a70;text-decoration:underline}
+/* antes/depois */
+#ad{padding-top:78px}
+.stage{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:.8;background:#0a343a;touch-action:none;user-select:none;-webkit-user-select:none}
+.stage img,.stage canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.stage canvas{touch-action:none}
+.lb{position:absolute;top:12px;padding:6px 12px;border-radius:999px;font:700 11px/1 Inst;letter-spacing:.14em;text-transform:uppercase;transition:opacity .6s;z-index:3;pointer-events:none}
+.lb.a{left:12px;background:var(--pe);color:#fff}.lb.d{right:12px;background:#fff;color:var(--pe);opacity:0}
+.stage.clean .lb.a{opacity:0}.stage.clean .lb.d{opacity:1}
+.hnt{position:absolute;left:0;right:0;bottom:14px;text-align:center;font-size:14px;z-index:3;pointer-events:none;color:#fff;transition:opacity .5s;animation:pulse 1.8s infinite}
+.stage.touched .hnt{opacity:0}
+.cases{display:flex;gap:8px;overflow:auto;margin:14px -20px 0;padding:2px 20px;scrollbar-width:none}
+.cases::-webkit-scrollbar{display:none}
+.cs{flex:none;padding:9px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.28);font-size:13.5px;white-space:nowrap;transition:all .3s}
+.cs.sel{background:#fff;color:var(--pe);border-color:#fff;font-weight:600}
+.adt{display:flex;gap:10px;margin-top:12px}
+.adt button{flex:1;padding:13px;border-radius:15px;border:1px solid rgba(255,255,255,.3);font-weight:600;font-size:14.5px}
+.cap{margin-top:12px;font-size:14px;opacity:.85;min-height:2.6em}
+.ba{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:.62;background:#0a343a;touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:ew-resize}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.baA{position:absolute;inset:0;clip-path:inset(0 50% 0 0)}
+.ba .lb.d{opacity:1}
+.baH{position:absolute;top:0;bottom:0;left:50%;width:3px;margin-left:-1.5px;background:#fff;z-index:4;pointer-events:none}
+.baH i{position:absolute;left:50%;top:50%;width:52px;height:52px;margin:-26px 0 0 -26px;border-radius:50%;background:#fff;display:grid;place-items:center;transition:transform .25s}
+.ba.drag .baH i{transform:scale(1.12)}
+.baH svg{width:24px;height:24px;fill:none;stroke:var(--pe);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+/* lupa */
+#lupa .stage{aspect-ratio:1/.88}
+#lens{position:absolute;width:150px;height:150px;border-radius:50%;overflow:hidden;border:2px solid var(--tq);z-index:4;pointer-events:none;left:0;top:0;will-change:transform}
+#lens img{position:absolute;max-width:none;width:auto;height:auto;filter:contrast(1.35) saturate(1.5)}
+.mk{position:absolute;z-index:5;padding:5px 10px;border-radius:999px;background:var(--tq);color:var(--pe);font:700 11.5px/1 Inst;opacity:0;transform:translate(-50%,-50%) scale(.6);transition:opacity .35s,transform .35s;pointer-events:none;white-space:nowrap}
+.mk.on{opacity:1;transform:translate(-50%,-50%) scale(1)}
+/* passo a passo */
+.steps{margin-top:24px;position:relative}
+.stp{position:relative;padding:0 0 38px 62px}
+.stp .n{position:absolute;left:0;top:-4px;font:italic 900 46px/1 Exo;color:rgba(3,38,44,.14);transition:color .6s}
+.stp.in .n{color:var(--tq)}
+.stp h3{font-size:23px;margin-bottom:6px;color:var(--pe)}
+.stp p{font-size:15px;color:#33545a}
+.stp .st{height:5px;border-radius:5px;background:rgba(3,34,39,.1);margin-top:12px;position:relative;overflow:hidden}
+.stp .st b{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--tq);border-radius:5px}
+.stp .ex{position:absolute;top:-9px;left:0;width:22px;height:22px;border-radius:7px;background:var(--pe);display:grid;place-items:center;transform:translateX(0)}
+.stp .ex::after{content:"";width:9px;height:9px;border-radius:50% 50% 50% 0;background:var(--tq);transform:rotate(-45deg)}
+.rail{position:absolute;left:22px;top:20px;bottom:30px;width:2px;background:rgba(3,34,39,.12)}
+.rail b{position:absolute;left:0;top:0;width:100%;height:0;background:var(--tq)}
+/* impermeabilização */
+.fab{position:relative;height:280px;border-radius:26px;overflow:hidden;margin-top:20px;touch-action:manipulation;
+background:
+repeating-linear-gradient(0deg,rgba(255,255,255,.07) 0 2px,transparent 2px 6px),
+repeating-linear-gradient(90deg,rgba(255,255,255,.1) 0 2px,transparent 2px 6px),#0a4a55}
+.fab .stain{position:absolute;border-radius:50%;background:radial-gradient(rgba(1,14,17,.75),rgba(1,14,17,0) 70%);transform:translate(-50%,-50%) scale(.2);opacity:0;animation:soak 5s ease-out forwards;pointer-events:none}
+@keyframes soak{10%{opacity:1;transform:translate(-50%,-50%) scale(1)}100%{opacity:0;transform:translate(-50%,-50%) scale(1.25)}}
+.fab .drop{position:absolute;width:20px;height:26px;margin:-13px 0 0 -10px;border-radius:50% 50% 50% 50%/62% 62% 38% 38%;background:radial-gradient(circle at 35% 30%,#fff 0 12%,var(--tq) 40%,#0b8aa0);pointer-events:none;animation:fall .5s cubic-bezier(.5,0,1,.6) forwards}
+@keyframes fall{from{transform:translateY(-200px);opacity:0}to{opacity:1}}
+.fab .drop.slide{animation:none;transition:transform 2.2s cubic-bezier(.5,0,.9,.6),opacity 2.2s;transform:translateY(300px) scaleY(1.2);opacity:.9}
+.tgl{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:5px;border-radius:999px;background:rgba(255,255,255,.1);margin-top:14px}
+.tgl button{padding:12px;border-radius:999px;font-weight:600;font-size:14.5px;transition:all .4s}
+.tgl button.on{background:#fff;color:var(--pe)}
+.fab em{position:absolute;left:0;right:0;bottom:12px;text-align:center;font-size:14px;font-style:normal;opacity:.85;pointer-events:none}
+.proof{display:flex;gap:12px;align-items:center;margin-top:16px;font-size:13.5px;opacity:.9}
+.proof img{width:84px;height:84px;object-fit:cover;border-radius:14px;flex:none}
+.vd{position:relative;display:block;width:100%;border-radius:26px;overflow:hidden;aspect-ratio:1;background:#0a343a;margin-top:6px}
+.vd.tall{aspect-ratio:9/13;margin-top:20px}
+.vd video{width:100%;height:100%;object-fit:cover;display:block}
+.vdp{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);display:flex;align-items:center;gap:8px;padding:12px 18px;border-radius:999px;background:#fff;color:var(--pe);font-weight:700;font-size:14.5px;white-space:nowrap;transition:opacity .4s;pointer-events:none}
+.vdp svg{width:16px;height:16px;fill:var(--pe)}
+#imper .cap{opacity:.75}
+/* empresas */
+.aud{display:grid;grid-template-columns:repeat(20,1fr);gap:4px;margin:22px 0 14px}
+.aud i{aspect-ratio:1;border-radius:35% 35% 20% 20%;background:rgba(3,34,39,.14);filter:blur(1.5px);transition:background .5s,filter .5s,transform .5s}
+.aud i.cl{background:var(--tq);filter:none;transform:scale(1.02)}
+.cnt{font:italic 900 64px/1 Exo;color:var(--pe)}
+.cnt small{font:italic 200 22px Exo;margin-left:6px}
+.chips.lt .chip{border-color:rgba(3,34,39,.25);color:var(--tx)}
+.lt .lead{color:#2e5157}
+/* depoimentos */
+.rail2{display:flex;gap:12px;overflow:auto;scroll-snap-type:x mandatory;margin:20px -20px 0;padding:6px 20px 8px;scrollbar-width:none}
+.rail2::-webkit-scrollbar{display:none}
+.cm{flex:none;width:76%;max-width:300px;scroll-snap-align:center;padding:18px;border-radius:22px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);filter:blur(5px) saturate(0);opacity:.5;transition:filter .9s,opacity .9s,transform .9s;transform:scale(.96)}
+.cm.in{filter:none;opacity:1;transform:none}
+.cm q{display:block;quotes:none;font-size:16px;line-height:1.35;margin-bottom:14px}
+.cm b{display:block;font-size:14px;color:var(--tq)}
+.cm small{opacity:.65;font-size:12.5px}
+.stars{color:#fff;letter-spacing:2px;font-size:13px;margin-bottom:8px}
+.gs{display:flex;align-items:baseline;gap:8px;margin-top:6px;font-size:14px;opacity:.85}
+.gs b{font:italic 900 38px Exo;color:#fff}
+.vid{position:relative;border-radius:22px;overflow:hidden;margin-top:16px;aspect-ratio:9/12}
+.vid video{width:100%;height:100%;object-fit:cover}
+/* faq */
+.fq{border-radius:20px;background:var(--sf);margin-bottom:10px;overflow:hidden}
+.fq button{width:100%;padding:17px 18px;text-align:left;font:italic 800 18px/1.15 Exo;color:var(--pe);display:flex;justify-content:space-between;gap:12px;align-items:center}
+.fq button::after{content:"+";font:300 26px/1 Inst;color:var(--tq);transition:transform .4s;flex:none}
+.fq.op button::after{transform:rotate(45deg)}
+.fq div{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s cubic-bezier(.2,.8,.2,1)}
+.fq.op div{grid-template-rows:1fr}
+.fq p{overflow:hidden;padding:0 18px;color:#33545a;font-size:15px;filter:blur(6px);opacity:.3;transition:filter .8s .1s,opacity .8s .1s}
+.fq.op p{filter:none;opacity:1;padding-bottom:18px}
+/* contato */
+#contato{padding-bottom:110px}
+.ct{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
+.ct a{display:grid;place-items:center;gap:8px;padding:22px 10px;border-radius:22px;border:1.5px solid rgba(255,255,255,.28);font-size:13.5px;transition:background .4s}
+.ct a:first-child{grid-column:1/3;background:var(--tq);border-color:var(--tq);color:var(--pe);font-weight:700;font-size:16px}
+.ct a svg{width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.ct a:active{background:rgba(255,255,255,.12)}
+.addr{margin-top:24px;opacity:.7;font-size:13.5px;line-height:1.5}
+/* mascote gota */
+#mas{position:fixed;z-index:55;width:44px;pointer-events:none;transition:transform 1s cubic-bezier(.2,.9,.2,1);will-change:transform}
+#mas svg{width:34px;height:40px;display:block}
+#mas .bub{position:absolute;bottom:46px;max-width:180px;width:max-content;padding:9px 13px;border-radius:14px;background:#fff;color:var(--pe);font-size:13px;font-weight:600;line-height:1.25}
+#mas.bl{left:10px;bottom:calc(env(safe-area-inset-bottom) + 12px);transform:translateX(-120px)}
+#mas.br{right:10px;bottom:calc(env(safe-area-inset-bottom) + 12px);transform:translateX(120px)}
+#mas.tl{left:10px;top:calc(env(safe-area-inset-top) + 68px);transform:translateX(-120px)}
+#mas.tr{right:10px;top:calc(env(safe-area-inset-top) + 68px);transform:translateX(120px)}
+#mas.show{transform:none}
+#mas.br .bub,#mas.tr .bub{right:0}
+#mas.bl .bub,#mas.tl .bub{left:0}
+#mas.tl .bub,#mas.tr .bub{bottom:auto;top:46px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.01ms!important}.rv,.sv img,.cm{filter:none;opacity:1;transform:none}}
+</style>
+</head>
+<body class="lock">
+
+<!-- ABERTURA -->
+<div id="gate" role="dialog" aria-label="Abertura">
+  <div class="core" id="core">
+    <img src="logo.svg" alt="Brilhante Higienizações" id="gLogo">
+    <h1 id="gTit"><span class="t">Tem jeito</span> <span class="b">sim.</span></h1>
+    <p>Higienização e impermeabilização em Teresina</p>
+    <i class="ln"></i>
+  </div>
+  <canvas id="fog"></canvas>
+  <div id="sq"></div>
+  <div id="hint"><b>Passe o dedo</b> no vidro</div>
+  <button id="skip">Entrar direto</button>
+</div>
+
+<nav id="menu" aria-label="Seções">
+  <a href="#links" data-s="links" aria-label="Início"><svg viewBox="0 0 24 24"><path d="M12 3c3.5 4.2 6 7.4 6 10.6A6 6 0 0 1 6 13.6C6 10.4 8.5 7.2 12 3z"/></svg></a>
+  <a href="#tri" data-s="tri" aria-label="Orçamento"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 10h8"/></svg></a>
+  <a href="#servicos" data-s="servicos" aria-label="Serviços"><svg viewBox="0 0 24 24"><rect x="3" y="9" width="18" height="8" rx="3"/><path d="M5 17v3M19 17v3M6 9V7a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v2"/></svg></a>
+  <a href="#ad" data-s="ad" aria-label="Antes e depois"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M12 4v16M7 9l2 2-2 2"/></svg></a>
+  <a href="#como" data-s="como" aria-label="Como fazemos"><svg viewBox="0 0 24 24"><path d="M5 19h14M7 15l5-10 5 10z"/></svg></a>
+  <a href="#quem" data-s="quem" aria-label="Quem já chamou"><svg viewBox="0 0 24 24"><path d="M12 4l2.4 5 5.4.7-4 3.8 1 5.4L12 16.2 7.2 18.9l1-5.4-4-3.8 5.4-.7z"/></svg></a>
+  <a href="#contato" data-s="contato" aria-label="Contato"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></a>
+</nav>
+
+<main>
+<!-- LINKS -->
+<section id="links" class="dk" data-s="links">
+  <div class="wrap">
+    <img class="logo rv" src="logo.svg" alt="Brilhante Higienizações">
+    <h2 class="rv d1"><span class="t">Tem jeito</span> <span class="b">sim.</span></h2>
+    <p class="lead rv d2">Higienização e impermeabilização profissional, com atendimento a domicílio em Teresina.</p>
+    <a class="big rv d2" id="wa1" href="https://wa.me/5586981320446" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg><span>Pedir orçamento no WhatsApp<small>(86) 98132-0446</small></span></a>
+    <a class="big alt rv d3" href="#tri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Montar meu orçamento em 3 passos</span></a>
+    <a class="big alt rv d3" href="https://www.instagram.com/brilhante_higienizacoes/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg><span>@brilhante_higienizacoes</span></a>
+    <div class="wipe-line"></div>
+    <div class="chips rv"><span class="chip">Sofá e poltrona</span><span class="chip">Colchão</span><span class="chip">Cadeiras</span><span class="chip">Tapete e carpete</span><span class="chip">Cortina</span><span class="chip">Carro</span><span class="chip">Cadeirinha</span><span class="chip">Impermeabilização</span></div>
+  </div>
+</section>
+
+<!-- TRIAGEM -->
+<section id="tri" class="dk" data-s="tri" style="background:#04353d">
+  <div class="wrap">
+    <div class="kick rv">Orçamento em 3 passos</div>
+    <h2 class="rv d1"><span class="t">Qual é o</span> <span class="b">seu problema?</span></h2>
+    <p class="lead rv d2 s">Conte em 3 respostas e a mensagem já vai pronta para o WhatsApp. Sem preço aqui: o orçamento é feito pela equipe.</p>
+    <div class="card rv d2" id="triCard"><div class="bars"><i></i><i></i><i></i></div><div id="triBox"></div></div>
+  </div>
+</section>
+
+<!-- SERVIÇOS -->
+<section id="servicos" class="lt" data-s="servicos">
+  <div class="wrap">
+    <div class="kick rv">O que a gente limpa</div>
+    <h2 class="rv d1"><span class="t">Qual peça</span> <span class="b">pede jeito?</span></h2>
+    <p class="lead rv d2">Toque na peça e peça o orçamento dela direto no WhatsApp.</p>
+    <div class="svgrid" id="svgrid"></div>
+  </div>
+</section>
+
+<!-- ANTES E DEPOIS -->
+<section id="ad" class="dk" data-s="ad">
+  <div class="wrap">
+    <div class="kick rv">Antes e depois reais</div>
+    <h2 class="rv d1"><span class="t">Arraste e</span> <span class="b">veja o jeito.</span></h2>
+    <p class="lead rv d2 s">Fotos dos serviços feitos pela Brilhante. Arraste a barra para o lado.</p>
+    <div class="ba rv d2" id="ba">
+      <img id="baD" alt="Depois da higienização" draggable="false">
+      <div class="baA" id="baAw"><img id="baA" alt="Antes da higienização" draggable="false"></div>
+      <span class="lb a">Antes</span><span class="lb d">Depois</span>
+      <div class="baH" id="baH"><i><svg viewBox="0 0 24 24"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></i></div>
+    </div>
+    <div class="cases" id="cases"></div>
+    <p class="cap" id="adCap"></p>
+  </div>
+</section>
+
+<!-- NEM TÁ TÃO SUJO -->
+<section id="lupa" class="sf" data-s="lupa">
+  <div class="wrap">
+    <div class="kick rv">"Ah, meu sofá nem tá tão sujo"</div>
+    <h2 class="rv d1"><span class="t">Nem tá</span> <span class="b">tão sujo?</span></h2>
+    <p class="lead rv d2 s">A frase que a equipe mais ouve. Arraste a lupa e veja o que um sofá de aparência limpa pode guardar.</p>
+    <div class="stage rv d2" id="lpStage">
+      <img src="img/lupa.jpg" alt="Sofá higienizado visto de perto" id="lpImg">
+      <div id="lens"><img src="img/lupa.jpg" alt=""></div>
+    </div>
+  </div>
+</section>
+
+<!-- COMO -->
+<section id="como" class="lt" data-s="como">
+  <div class="wrap">
+    <div class="kick rv">Como a gente faz</div>
+    <h2 class="rv d1"><span class="t">Limpeza</span> <span class="b">semisseca.</span></h2>
+    <p class="lead rv d2 s">A água serve só para diluir os produtos. Sem sujeira, sem bagunça.</p>
+    <div class="steps" id="steps"><div class="rail"><b></b></div></div>
+  </div>
+</section>
+
+<!-- IMPERMEABILIZAÇÃO -->
+<section id="imper" class="dk" data-s="imper">
+  <div class="wrap">
+    <div class="kick rv">Impermeabilização</div>
+    <h2 class="rv d1"><span class="t">Derramou?</span> <span class="b">Fica por cima.</span></h2>
+    <p class="lead rv d2 s">Os produtos protegem as fibras do tecido para o líquido ficar na superfície e dar tempo de limpar.</p>
+    <button class="vd rv d2" id="impB" aria-label="Ver o teste de impermeabilização"><video id="impV" src="media/imper.mp4" poster="img/imper_poster.jpg" muted playsinline preload="none"></video><span class="vdp" id="impP"><svg viewBox="0 0 24 24"><path d="M8 5l12 7-12 7z"/></svg>Toque para derramar</span></button>
+    <p class="cap rv">Vídeo real da Brilhante: a água é derramada no assento impermeabilizado, fica por cima e sai no papel.</p>
+  </div>
+</section>
+
+<!-- EMPRESAS -->
+<section id="emp" class="lt" data-s="emp">
+  <div class="wrap">
+    <div class="kick rv">Para empresas</div>
+    <h2 class="rv d1"><span class="t">Quase 300</span> <span class="b">cadeiras.</span></h2>
+    <p class="lead rv d2 s">Foi o serviço feito na Águas de Teresina, com limpeza a seco. Fileira por fileira.</p>
+    <div class="aud" id="aud"></div>
+    <div class="cnt" id="cnt">0<small>cadeiras</small></div>
+    <div class="chips lt rv"><span class="chip">Águas de Teresina</span><span class="chip">Restaurante Matutu</span><span class="chip">Clínicas</span><span class="chip">Auditórios e escritórios</span><span class="chip">Fazendas e chácaras</span></div>
+    <button class="vd tall rv" id="agB" aria-label="Ver o vídeo do serviço na Águas de Teresina"><video id="agV" src="media/aguas.mp4" poster="img/aguas_poster.jpg" playsinline preload="none"></video><span class="vdp" id="agP"><svg viewBox="0 0 24 24"><path d="M8 5l12 7-12 7z"/></svg>Ver o vídeo do serviço</span></button>
+    <a class="big rv" style="margin-top:20px" id="waEmp" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg><span>Orçamento para minha empresa</span></a>
+  </div>
+</section>
+
+<!-- QUEM JÁ CHAMOU -->
+<section id="quem" class="dk" data-s="quem">
+  <div class="wrap">
+    <div class="kick rv">Quem já chamou</div>
+    <h2 class="rv d1"><span class="t">Comentários</span> <span class="b">de verdade.</span></h2>
+    <div class="gs rv d2"><b>5,0</b><span>no Google · 25 avaliações</span></div>
+    <div class="rail2" id="rail2"></div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="lt" data-s="faq">
+  <div class="wrap">
+    <div class="kick rv">Dúvidas</div>
+    <h2 class="rv d1"><span class="t">Perguntas</span> <span class="b">frequentes.</span></h2>
+    <div id="faqL" style="margin-top:20px"></div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section id="contato" class="dk" data-s="contato">
+  <div class="wrap">
+    <img class="logo rv" src="logo.svg" alt="Brilhante" style="width:min(60vw,250px);margin-bottom:20px">
+    <h2 class="rv d1"><span class="t">Seu estofado</span> <span class="b">tem jeito.</span></h2>
+    <div class="ct rv d2">
+      <a href="https://wa.me/5586981320446" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M3 21l1.5-5A9 9 0 1 1 8 19.500z"/></svg>WhatsApp</a>
+      <a href="https://www.instagram.com/brilhante_higienizacoes/" target="_blank" rel="noopener" aria-label="Instagram da Brilhante"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg>Instagram</a>
+      <a href="https://www.instagram.com/paulobrilhante/" target="_blank" rel="noopener" aria-label="Instagram do Paulo"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Paulo</a>
+      <a href="https://www.google.com/maps/search/?api=1&query=-5.0701663,-42.7539786" target="_blank" rel="noopener" aria-label="Como chegar"><svg viewBox="0 0 24 24"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.500"/></svg>Mapa</a>
+    </div>
+    <p class="addr rv">Av. Aquiles Wall Ferraz, 23 · Campestre · Teresina-PI<br>Atendimento a domicílio.</p>
+  </div>
+</section>
+</main>
+
+<div id="mas" class="bl" aria-hidden="true"><div class="bub" id="bub"></div>
+<svg viewBox="0 0 262 310"><path d="M6 6 L172 62 C236 90 262 160 236 224 C208 292 110 316 52 272 C8 240 -2 150 6 6Z" fill="#10ACC5"/><ellipse cx="86" cy="120" rx="16" ry="28" fill="#fff" opacity=".85" transform="rotate(24 86 120)"/></svg></div>
+
+<script>
+(function(){
+"use strict";
+var PH="5586981320446",RM=matchMedia("(prefers-reduced-motion:reduce)").matches;
+var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
+function wa(lines){return "https://wa.me/"+PH+"?text="+encodeURIComponent(lines.join("\n"))}
+function wapa(lines){return wa(["Olá, Brilhante Higienizações!"].concat(lines))}
+$("#waEmp").href=wapa(["Tipo: empresa","Peças: cadeiras, carpete ou outros","","Quero um orçamento. Posso enviar uma foto?"]);
+$("#wa1").href=wapa(["","Quero um orçamento. Posso enviar uma foto?"]);
+
+/* ---------- SERVIÇOS ---------- */
+var SV=[["Sofá e poltrona","sofa"],["Colchão","colchao"],["Cadeiras","cadeiras"],["Tapete e carpete","tapete"],["Cortina","cortina"],["Carro por dentro","carro"],["Cadeirinha de bebê","bebe"],["Impermeabilização","imper"]];
+var g=$("#svgrid");
+SV.forEach(function(s,i){
+  var a=document.createElement("a");a.className="sv rv"+(i==0?" wide":"");a.style.transitionDelay=(i%2)*.1+"s";
+  a.href=wapa(["Peça: "+s[0],"","Quero um orçamento. Posso enviar uma foto?"]);a.target="_blank";a.rel="noopener";
+  a.innerHTML='<img src="img/s_'+s[1]+'.jpg" alt="'+s[0]+'"><i><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></i><span>'+s[0]+'</span>';
+  g.appendChild(a);
+});
+
+/* ---------- REVEAL ---------- */
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in")}})},{threshold:.18,rootMargin:"0px 0px -6% 0px"});
+function obs(root){$$(".rv",root).forEach(function(n){io.observe(n)})}
+obs(document);
+/* cartões de serviço ganham nitidez quando chegam ao centro */
+var ioS=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add("in")})},{threshold:.35});
+$$(".sv").forEach(function(n){ioS.observe(n)});
+
+/* ---------- ABERTURA (vidro embaçado) ---------- */
+var gate=$("#gate"),cv=$("#fog"),cx=cv.getContext("2d"),W,H,dpr,done=false,userTouched=false,moved=0,drips=[],demoOn=false;
+function rnd(a,b){return a+Math.random()*(b-a)}
+function sizeFog(){dpr=Math.min(devicePixelRatio||1,2);W=gate.clientWidth;H=gate.clientHeight;cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0);paintFog()}
+function paintFog(){
+  cx.globalCompositeOperation="source-over";cx.globalAlpha=1;
+  /* 1. a cena de trás, desfocada (reduz e amplia) */
+  var lg=$("#gLogo"),lr=lg.getBoundingClientRect(),t=$("#gTit").getBoundingClientRect(),sc=.06;
+  var o=document.createElement("canvas");o.width=Math.ceil(W*sc);o.height=Math.ceil(H*sc);var oc=o.getContext("2d");
+  oc.fillStyle="#032227";oc.fillRect(0,0,o.width,o.height);
+  if(lg.complete&&lg.naturalWidth)oc.drawImage(lg,lr.left*sc,lr.top*sc,lr.width*sc,lr.height*sc);
+  oc.fillStyle="#fff";oc.font="italic 800 "+(t.height*sc*.85)+"px Exo,sans-serif";oc.textAlign="center";oc.textBaseline="middle";oc.fillText("Tem jeito sim.",(t.left+t.width/2)*sc,(t.top+t.height/2)*sc);
+  cx.imageSmoothingEnabled=true;cx.imageSmoothingQuality="high";cx.drawImage(o,0,0,W,H);
+  /* 2. véu do vidro embaçado */
+  var v=cx.createLinearGradient(0,0,0,H);v.addColorStop(0,"rgba(206,232,237,.46)");v.addColorStop(.5,"rgba(170,212,220,.36)");v.addColorStop(1,"rgba(206,232,237,.5)");cx.fillStyle=v;cx.fillRect(0,0,W,H);
+  /* 3. grão */
+  for(var k=0;k<W*H/260;k++){cx.fillStyle=Math.random()<.5?"rgba(255,255,255,.07)":"rgba(3,34,39,.07)";cx.fillRect(Math.random()*W,Math.random()*H,1.2,1.2)}
+  /* 4. gotículas de condensação */
+  var n=Math.round(W*H/1500);
+  for(k=0;k<n;k++){var x=Math.random()*W,y=Math.random()*H,r=Math.random()<.07?rnd(4.5,8.5):rnd(1,3.4);drop(x,y,r)}
+}
+function drop(x,y,r){
+  cx.beginPath();cx.ellipse(x,y,r,r*1.12,0,0,7);cx.fillStyle="rgba(3,34,39,.26)";cx.fill();
+  cx.beginPath();cx.ellipse(x,y+r*.18,r*.82,r*.86,0,0,7);cx.fillStyle="rgba(220,244,248,.22)";cx.fill();
+  cx.beginPath();cx.arc(x-r*.3,y-r*.34,Math.max(.5,r*.26),0,7);cx.fillStyle="rgba(255,255,255,.85)";cx.fill();
+}
+function erase(x,y,r){
+  cx.globalCompositeOperation="destination-out";
+  var gr=cx.createRadialGradient(x,y,r*.55,x,y,r);gr.addColorStop(0,"rgba(0,0,0,1)");gr.addColorStop(1,"rgba(0,0,0,0)");
+  cx.fillStyle=gr;cx.beginPath();cx.arc(x,y,r,0,7);cx.fill();
+}
+var BR=44,sinceDrip=0;
+function seg(x0,y0,x1,y1){var d=Math.hypot(x1-x0,y1-y0),n=Math.max(1,Math.ceil(d/(BR*.3)));for(var i=0;i<=n;i++)erase(x0+(x1-x0)*i/n,y0+(y1-y0)*i/n,BR);
+  sinceDrip+=d;if(sinceDrip>rnd(46,90)){sinceDrip=0;drips.push({x:x1+rnd(-BR*.6,BR*.6),y:y1+BR*.75,r:rnd(3,5.5),v:rnd(1.6,3.4),life:rnd(60,190),w:Math.random()*6})}}
+function stepDrips(){
+  for(var i=drips.length-1;i>=0;i--){var d=drips[i];d.y+=d.v;d.x+=Math.sin((d.y+d.w*20)/22)*.35;d.life-=d.v;d.r*=.994;erase(d.x,d.y,d.r);
+    if(d.life<=0||d.y>H+10){/* a gota para e fica pendurada */ cx.globalCompositeOperation="source-over";drop(d.x,d.y+d.r,d.r*.9);drips.splice(i,1)}}
+}
+/* passada de demonstração: um traço sozinho mostra o gesto */
+function demo(){
+  if(userTouched||done||RM)return;demoOn=true;
+  var t0=performance.now(),dur=1250,lr=$("#gLogo").getBoundingClientRect(),px=null,py=null;
+  (function f(t){
+    if(userTouched||done){demoOn=false;return}
+    var k=Math.min(1,(t-t0)/dur),e=k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2;
+    var x=lr.left-10+(lr.width+20)*e,y=lr.top+lr.height*.5+Math.sin(e*Math.PI*1.6)*lr.height*.34;
+    if(px!==null)seg(px,py,x,y);px=x;py=y;
+    if(k<1)requestAnimationFrame(f);else{demoOn=false;$("#hint").classList.add("on")}
+  })(t0);
+}
+function finish(){
+  if(done)return;done=true;
+  $("#hint").classList.remove("on");$("#skip").style.opacity=0;
+  var sq=$("#sq"),t0=performance.now(),dur=RM?1:950;sq.style.opacity=1;
+  (function step(t){
+    var k=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-k,3),y=-30+(H+60)*e;
+    cx.globalCompositeOperation="destination-out";cx.fillStyle="#000";cx.fillRect(0,0,W,y);
+    sq.style.transform="translateY("+y+"px)";
+    if(k<1)requestAnimationFrame(step);else{sq.style.opacity=0;drips.length=0;gate.classList.add("clean");setTimeout(leave,RM?10:1150)}
+  })(t0);
+}
+function leave(){
+  gate.classList.add("go");
+  setTimeout(function(){gate.style.display="none";document.body.classList.remove("lock");$("#menu").classList.add("on");startMascot()},1050);
+}
+var last=null;
+cv.addEventListener("pointerdown",function(e){if(done)return;userTouched=true;try{cv.setPointerCapture(e.pointerId)}catch(_){}last=[e.clientX,e.clientY];erase(e.clientX,e.clientY,BR);$("#hint").classList.remove("on")});
+cv.addEventListener("pointermove",function(e){if(done||!last)return;seg(last[0],last[1],e.clientX,e.clientY);moved+=Math.hypot(e.clientX-last[0],e.clientY-last[1]);last=[e.clientX,e.clientY];if(moved>W*1.5)finish()});
+["pointerup","pointercancel"].forEach(function(n){cv.addEventListener(n,function(){if(!last)return;last=null;if(!done)setTimeout(finish,moved>W*.3?260:120)})});
+$("#skip").addEventListener("click",function(){if(done)return;done=true;$("#hint").classList.remove("on");leave()});
+(function loop(){if(gate.style.display==="none")return;if(drips.length&&!done)stepDrips();requestAnimationFrame(loop)})();
+addEventListener("resize",function(){if(!done&&!userTouched&&!demoOn)sizeFog()});
+sizeFog();
+var gl=$("#gLogo"),fogReady=0;function ready(){if(++fogReady<2)return;if(!userTouched)sizeFog();setTimeout(demo,700)}
+if(gl.complete)ready();else gl.addEventListener("load",ready);
+(document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(ready);
+if(RM){setTimeout(function(){if(!done)$("#skip").click()},50)}
+
+/* ---------- MENU ---------- */
+var secs=$$("main section"),mn=$$("#menu a");
+var map={links:"links",servicos:"servicos",tri:"tri",ad:"ad",lupa:"ad",como:"como",imper:"como",emp:"quem",quem:"quem",faq:"contato",contato:"contato"};
+var cur="links";
+var ioM=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){cur=e.target.dataset.s;mn.forEach(function(a){a.classList.toggle("act",a.dataset.s===map[cur])});say()}})},{rootMargin:"-45% 0px -50% 0px"});
+secs.forEach(function(s){ioM.observe(s)});
+mn.forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var t=$(a.getAttribute("href"));if(t)t.scrollIntoView({behavior:RM?"auto":"smooth"})})});
+$$("a[href='#tri']").forEach(function(a){if(a.closest("#menu"))return;a.addEventListener("click",function(e){e.preventDefault();$("#tri").scrollIntoView({behavior:"smooth"})})});
+
+/* ---------- MASCOTE ---------- */
+var mas=$("#mas"),bub=$("#bub"),corners=["bl","br"],ci=0,mOn=false,mTm;
+var SAY={links:"Tem jeito sim!",servicos:"Qual peça pede jeito?",tri:"Me conta o problema!",ad:"Arrasta a barra!",lupa:"Vai na lupa!",como:"Semisseco: sem bagunça.",imper:"Olha o teste real!",emp:"Quase 300 cadeiras!",quem:"Gente de verdade falando.",faq:"Tirou a dúvida?",contato:"Chama no zap!"};
+function say(){bub.textContent=SAY[cur]||"Tem jeito sim!"}
+function startMascot(){if(mOn||RM)return;mOn=true;cycle()}
+function cycle(){
+  mas.className=corners[ci%2];say();
+  mTm=setTimeout(function(){mas.classList.add("show");
+    mTm=setTimeout(function(){mas.classList.remove("show");ci++;mTm=setTimeout(cycle,5200)},4300)},120);
+}
+
+/* ---------- TRIAGEM ---------- */
+var P=[["Derramei algo no estofado","Derramei algo no estofado","herop"],["Mancha antiga ou risco de caneta","Mancha antiga ou risco de caneta","herop"],["Cheiro de pet, xixi ou mofo","Cheiro de pet, xixi ou mofo","sofa2"],["Alergia, rinite ou ácaros","Alergia, rinite ou ácaros","sofa1"],["Tenho criança ou bebê em casa","Criança ou bebê em casa","bebe"],["Vêm visitas ou fim de ano","Visitas ou fim de ano chegando","cad2"],["Acho que não tem mais jeito","Acho que não tem mais jeito","herop"],["Está limpo e quero proteger","Quero proteger (impermeabilização)","sofa1"],["É para a minha empresa","É para a minha empresa","cad2"]];
+var PC=["Sofá e poltrona","Cadeiras","Colchão","Tapete ou carpete","Cortina","Carro","Cadeirinha de bebê"];
+var DY=["Seg","Ter","Qua","Qui","Sex","Sáb","Qualquer dia"];
+var st={p:null,pc:{},b:"",d:null,step:0};
+var box=$("#triBox"),bars=$$("#triCard .bars i");
+function setBars(){bars.forEach(function(b,i){b.classList.toggle("on",i<=st.step&&st.step<3||st.step>=3)})}
+function ren(){
+  setBars();
+  if(st.step===0){
+    box.innerHTML='<div class="qt"><em>Qual é o</em> problema?</div><div class="qs">Escolha o que mais se parece com o seu caso.</div><div class="opts" id="o0"></div><div class="nav"><span></span><button class="nx" id="n0" '+(st.p===null?"disabled":"")+'>Próximo</button></div>';
+    var o=$("#o0");P.forEach(function(p,i){var b=document.createElement("button");b.className="op"+(st.p===i?" sel":"");b.textContent=p[0];b.onclick=function(){st.p=i;$$(".op",o).forEach(function(x,j){x.classList.toggle("sel",j===i)});$("#n0").disabled=false};o.appendChild(b)});
+    $("#n0").onclick=function(){st.step=1;ren()};
+  }else if(st.step===1){
+    box.innerHTML='<div class="qt"><em>Quais</em> peças?</div><div class="qs">Pode marcar várias.</div><div class="opts" id="o1"></div><div class="nav"><button class="bk" id="b1">Voltar</button><button class="nx" id="n1">Próximo</button></div>';
+    var o1=$("#o1");
+    function drawQ(){o1.innerHTML="";PC.forEach(function(n){var on=st.pc[n]!=null;var b=document.createElement("button");b.className="op"+(on?" sel":"");b.textContent=n;b.onclick=function(){if(on)delete st.pc[n];else st.pc[n]=1;drawQ()};o1.appendChild(b);
+      if(on&&(n==="Cadeiras"||n==="Colchão")){var q=document.createElement("div");q.className="qty";q.innerHTML=(n==="Cadeiras"?"Quantas?":"Tamanho/quantidade:")+' <button>−</button><b>'+st.pc[n]+'</b><button>+</button>';var bt=q.querySelectorAll("button");bt[0].onclick=function(){st.pc[n]=Math.max(1,st.pc[n]-1);drawQ()};bt[1].onclick=function(){st.pc[n]=Math.min(400,st.pc[n]+(st.pc[n]>=20?10:1));drawQ()};o1.appendChild(q)}});$("#n1").disabled=!Object.keys(st.pc).length}
+    drawQ();$("#b1").onclick=function(){st.step=0;ren()};$("#n1").onclick=function(){st.step=2;ren()};
+  }else if(st.step===2){
+    box.innerHTML='<div class="qt"><em>Onde e</em> quando?</div><div class="qs">Bairro de Teresina e o melhor dia.</div><input class="fld" id="fb" placeholder="Seu bairro ou cidade" value="'+st.b.replace(/"/g,"")+'"><div class="days" id="dy"></div><div class="nav"><button class="bk" id="b2">Voltar</button><button class="nx" id="n2">Ver meu resultado</button></div>';
+    var dy=$("#dy");function dd(){dy.innerHTML="";DY.forEach(function(d){var b=document.createElement("button");b.className="op"+(st.d===d?" sel":"");b.textContent=d;b.onclick=function(){st.d=d;dd();chk()};dy.appendChild(b)})}
+    function chk(){$("#n2").disabled=!(st.b.trim().length>1&&st.d)}dd();chk();
+    $("#fb").oninput=function(){st.b=this.value;chk()};
+    $("#b2").onclick=function(){st.step=1;ren()};$("#n2").onclick=function(){st.step=3;ren()};
+  }else{
+    var p=P[st.p],pcs=Object.keys(st.pc).map(function(n){return n+(st.pc[n]>1?" ("+st.pc[n]+")":"")}).join(", ");
+    var lines=["Problema: "+p[1],"Peças: "+pcs,"Bairro: "+st.b.trim(),"Melhor dia: "+st.d,"","Quero um orçamento. Posso enviar uma foto?"];
+    box.innerHTML='<div class="tag"><div class="kick" style="margin-bottom:6px">Etiqueta do seu serviço</div><h3>Tem jeito sim.</h3><dl><dt>Problema</dt><dd>'+p[1]+'</dd><dt>Peças</dt><dd>'+pcs+'</dd><dt>Bairro</dt><dd>'+st.b.trim().replace(/</g,"")+'</dd><dt>Dia</dt><dd>'+st.d+'</dd></dl><div class="case"><img src="img/'+p[2]+'_d.jpg" alt="Caso parecido"><span>Um caso parecido, feito pela Brilhante. O resultado depende do tecido e do tempo da mancha; a equipe avalia pela foto.</span></div><a class="big" href="'+wapa(lines)+'" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg><span>Enviar no WhatsApp</span></a><button class="rs" id="rs">Refazer</button></div>';
+    $("#rs").onclick=function(){st={p:null,pc:{},b:"",d:null,step:0};ren()};
+  }
+}
+ren();
+
+/* ---------- ANTES E DEPOIS ---------- */
+var CASES=[
+ {k:"herop",n:"Cadeiras sem jeito",c:"O que as outras empresas dizem: “infelizmente não tem mais jeito”. O que a gente diz: tem jeito sim.",ar:.62},
+ {k:"cad2",n:"Cadeiras de palha",c:"Cadeiras de jantar, novinhas de novo.",ar:.62},
+ {k:"sofa1",n:"Sofá retrátil",c:"Sofá retrátil higienizado.",ar:.8},
+ {k:"sofa2",n:"Sofá com aspecto de velho",c:"Sofá sujo e com aspecto de velho, higienizado e cheiroso.",ar:.9},
+ {k:"bebe",n:"Cadeirinha de bebê",c:"Mantenha sempre a higienização da cadeirinha do seu filho em dia.",ar:.9}];
+var ba=$("#ba"),baAw=$("#baAw"),baH=$("#baH"),baP=.5,baUsed=false;
+var cb=$("#cases");CASES.forEach(function(c,i){var b=document.createElement("button");b.className="cs"+(i===0?" sel":"");b.textContent=c.n;b.onclick=function(){loadCase(i)};cb.appendChild(b)});
+function baSet(p){baP=Math.min(.98,Math.max(.02,p));baAw.style.clipPath="inset(0 "+(100-baP*100)+"% 0 0)";baH.style.left=baP*100+"%"}
+function loadCase(i){$$(".cs").forEach(function(b,j){b.classList.toggle("sel",j===i)});var c=CASES[i];ba.style.aspectRatio=String(c.ar);$("#adCap").textContent=c.c;$("#baD").src="img/"+c.k+"_d.jpg";$("#baA").src="img/"+c.k+"_a.jpg";baSet(.5)}
+var baDrag=false,baSX=0,baSY=0,baLock=0;
+function baX(e){var r=ba.getBoundingClientRect();return (e.clientX-r.left)/r.width}
+ba.addEventListener("pointerdown",function(e){baDrag=true;baUsed=true;ba.classList.add("drag");try{ba.setPointerCapture(e.pointerId)}catch(_){}baSet(baX(e))});
+ba.addEventListener("pointermove",function(e){if(baDrag)baSet(baX(e))});
+["pointerup","pointercancel"].forEach(function(n){ba.addEventListener(n,function(){baDrag=false;ba.classList.remove("drag")})});
+loadCase(0);
+/* demonstração: a barra vai e volta uma vez quando a peça aparece */
+new IntersectionObserver(function(es,o){if(es[0].isIntersecting&&!baUsed&&!RM){o.disconnect();var t0=performance.now();(function w(t){if(baUsed)return;var k=(t-t0)/2200;if(k>=1){baSet(.5);return}baSet(.5+.3*Math.sin(k*Math.PI*2));requestAnimationFrame(w)})(t0)}},{threshold:.6}).observe(ba);
+
+/* ---------- LUPA ---------- */
+var lpS=$("#lpStage"),lens=$("#lens"),lensI=$("#lens img"),LZ=2.3,LR=75,lx=.5,ly=.45,lowned=0;
+var MK=[["ácaros",.22,.3],["poeira",.7,.25],["suor",.5,.62],["farelos",.28,.78],["pelos",.78,.7]];
+MK.forEach(function(m){var d=document.createElement("div");d.className="mk";d.textContent=m[0];d.style.left=m[1]*100+"%";d.style.top=m[2]*100+"%";d.dataset.x=m[1];d.dataset.y=m[2];lpS.appendChild(d)});
+function lens2(nx,ny){
+  var r=lpS.getBoundingClientRect(),x=nx*r.width,y=ny*r.height;
+  lens.style.transform="translate("+(x-LR)+"px,"+(y-LR)+"px)";
+  lensI.style.width=(r.width*LZ)+"px";lensI.style.height=(r.height*LZ)+"px";
+  lensI.style.left=(LR-x*LZ)+"px";lensI.style.top=(LR-y*LZ)+"px";
+  $$(".mk",lpS).forEach(function(m){var mx=m.dataset.x*r.width,my=m.dataset.y*r.height;m.classList.toggle("on",Math.hypot(mx-x,my-y)<LR*1.15)});
+}
+function lpMove(e){var r=lpS.getBoundingClientRect();lx=Math.min(1,Math.max(0,(e.clientX-r.left)/r.width));ly=Math.min(1,Math.max(0,(e.clientY-r.top)/r.height));lowned=performance.now();lens2(lx,ly)}
+lpS.addEventListener("pointerdown",function(e){lpS.setPointerCapture(e.pointerId);lpMove(e)});
+lpS.addEventListener("pointermove",function(e){if(e.buttons||e.pointerType==="touch")lpMove(e);else lpMove(e)});
+var lpVis=false;new IntersectionObserver(function(es){lpVis=es[0].isIntersecting},{threshold:.2}).observe(lpS);
+
+/* ---------- COMO ---------- */
+var STEPS=[["Aspiração","Primeiro a poeira sai: aspiração do estofado antes de qualquer produto."],["Produtos","Aplicação dos produtos, com a água só para diluir."],["Esfregação","Esfregação e remoção das manchas, peça por peça."],["Enxágue","Enxágue e preparação para a secagem."],["Pré-secagem","Pré-secagem com soprador."]];
+var sp=$("#steps");STEPS.forEach(function(s,i){var d=document.createElement("div");d.className="stp rv";d.innerHTML='<span class="n">'+(i+1)+'</span><h3>'+s[0]+'</h3><p>'+s[1]+'</p><div class="st"><b></b><span class="ex"></span></div>';sp.appendChild(d)});
+obs(sp);
+var stps=$$(".stp",sp),rail=$(".rail b",sp);
+function steps(){
+  var vh=innerHeight;stps.forEach(function(s){var r=s.getBoundingClientRect(),p=Math.min(1,Math.max(0,(vh*.86-r.top)/(r.height+vh*.2)));$(".st b",s).style.width=p*100+"%";var ex=$(".ex",s),bw=s.querySelector(".st").clientWidth;ex.style.transform="translateX("+Math.max(0,p*bw-22)+"px)"});
+  var sr=sp.getBoundingClientRect(),pr=Math.min(1,Math.max(0,(vh*.7-sr.top)/sr.height));rail.style.height=pr*100+"%";
+}
+
+/* ---------- VÍDEOS REAIS ---------- */
+function vbtn(b,v,p,loop){b.addEventListener("click",function(){if(v.paused){v.play().catch(function(){});p.style.opacity=0}else{v.pause();p.style.opacity=1}});v.addEventListener("ended",function(){p.style.opacity=1;v.currentTime=0})}
+vbtn($("#impB"),$("#impV"),$("#impP"));vbtn($("#agB"),$("#agV"),$("#agP"));
+new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting){var v=e.target.querySelector("video");if(v&&!v.paused){v.pause();e.target.querySelector(".vdp").style.opacity=1}}})},{threshold:.2}).observe($("#impB"));
+/* ---------- EMPRESAS ---------- */
+var aud=$("#aud"),AUD=[];for(var i=0;i<300;i++){var c=document.createElement("i");aud.appendChild(c);AUD.push(c)}
+var cnt=$("#cnt");
+function audit(){
+  var r=aud.getBoundingClientRect(),vh=innerHeight,p=Math.min(1,Math.max(0,(vh*.85-r.top)/(r.height+vh*.25)));
+  var n=Math.round(p*300);AUD.forEach(function(c,i){var on=i<n;if(on!==c.classList.contains("cl"))c.classList.toggle("cl",on)});
+  if(p>=.999){cnt.innerHTML="quase 300<small>cadeiras</small>"}else{if(!cnt.firstChild||cnt.firstChild.nodeType!==3)cnt.innerHTML="0<small>cadeiras</small>";cnt.firstChild.nodeValue=n}
+}
+
+/* ---------- COMENTÁRIOS ---------- */
+var CM=[["Fez um milagre","@ulyssesfeitosa","05/2022 · cadeiras"],["Pensei que tinha coberto com um novo tecido","@paulinha_2389","05/2022 · cadeiras"],["Empresa de excelência!","@progimaqdistribuidora","03/2026 · Águas de Teresina"],["Ótimo profissional","@gersonfalagood","03/2026 · Águas de Teresina"],["Referência","@diegocenturiao90","03/2026 · Águas de Teresina"],["Somos clientes também!","@prof.leonardo_rodrigues","03/2026 · Águas de Teresina"],["Serviço de primeiríssima qualidade!!!","@leopoldobmf","02/2020"],["A melhor","@simone_terto","07/2023"],["Contratei o serviço e realmente o resultado foi muito melhor do que eu esperava! Ficou tudo limpinho e cheiroso, sem falar da pontualidade da equipe! Recomendo","Simone Terto · Google","avaliação 5 estrelas"],["Serviço de altíssima qualidade. Entrega dentro do prazo. Recomendo","Catarina Lago · Google","avaliação 5 estrelas"]];
+var r2=$("#rail2");CM.forEach(function(c){var d=document.createElement("div");d.className="cm";d.innerHTML='<div class="stars">★★★★★</div><q>“'+c[0]+'”</q><b>'+c[1]+'</b><small>'+c[2]+'</small>';r2.appendChild(d)});
+var ioC=new IntersectionObserver(function(es){es.forEach(function(e){e.target.classList.toggle("in",e.isIntersecting)})},{root:r2,threshold:.6});$$(".cm",r2).forEach(function(c){ioC.observe(c)});
+/* auto-avanço lento */
+var rIdx=0;setInterval(function(){if(!r2.matches(":hover")&&document.body.classList.contains("lock")===false){var rr=r2.getBoundingClientRect();if(rr.top<innerHeight&&rr.bottom>0){rIdx=(rIdx+1)%CM.length;var c=r2.children[rIdx];r2.scrollTo({left:c.offsetLeft-(r2.clientWidth-c.clientWidth)/2,behavior:"smooth"})}}},3600);
+
+/* ---------- FAQ ---------- */
+var FQ=[["Precisa levar o sofá até vocês?","Não. O atendimento é a domicílio em Teresina: a equipe vai até você."],["Como é a limpeza?","É semisseca: a água serve só para diluir os produtos. Os passos são aspiração, aplicação dos produtos, esfregação e remoção de manchas, enxágue e preparação para a secagem, com pré-secagem por soprador."],["Tira mancha de caneta, tinta ou bebida?","Muitos casos reais estão na seção de antes e depois. O resultado depende do tecido e do tempo da mancha; mande uma foto no WhatsApp para a equipe avaliar."],["Vocês limpam carro e cadeirinha de bebê?","Sim: higienização interna veicular, banco de couro com hidratação, motor e chuva ácida, oxi-sanitização e cadeirinha de bebê."],["O que é a impermeabilização?","É a aplicação de produtos que protegem as fibras do tecido para que líquidos fiquem por cima, dando mais tempo para limpar."],["Atendem empresas?","Sim: cadeiras de auditório, carpetes de clínicas e escritórios, restaurantes e também colchões de fazendas e chácaras."],["Como peço o orçamento?","Pelo WhatsApp (86) 98132-0446. Conte o problema, a peça e o bairro, e envie uma foto."]];
+var fl=$("#faqL");FQ.forEach(function(q,i){var d=document.createElement("div");d.className="fq rv";d.innerHTML='<button>'+q[0]+'</button><div><p>'+q[1]+'</p></div>';d.firstChild.onclick=function(){d.classList.toggle("op")};fl.appendChild(d)});obs(fl);
+
+/* ---------- LOOP ---------- */
+function tick(t){
+  if(!document.hidden){
+    if(lpVis&&performance.now()-lowned>2500&&!RM){var a=t/1700;lens2(.5+.3*Math.sin(a),.48+.22*Math.sin(a*2))}
+  }
+  requestAnimationFrame(tick);
+}
+requestAnimationFrame(tick);
+var sc=0;addEventListener("scroll",function(){if(sc)return;sc=requestAnimationFrame(function(){sc=0;steps();audit()})},{passive:true});
+steps();audit();
+addEventListener("load",function(){say();lens2(.5,.45)});
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mandapropiqui-debug.github.io/brilhante-higienizacoes/sitemap.xml
