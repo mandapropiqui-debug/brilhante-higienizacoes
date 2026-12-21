@@ -1,2 +1,45 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://mandapropiqui-debug.github.io/brilhante-higienizacoes/</loc></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://brilhantehigienizacoes.com.br/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://brilhantehigienizacoes.com.br/og.jpg</image:loc>
+      <image:caption>Brilhante Higienizações em Teresina-PI</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://brilhantehigienizacoes.com.br/img/lupa.webp</image:loc>
+      <image:caption>Sofá higienizado visto de perto com lupa</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://brilhantehigienizacoes.com.br/img/s_sofa.webp</image:loc>
+      <image:caption>Higienização de sofá e poltrona em Teresina</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://brilhantehigienizacoes.com.br/img/s_colchao.webp</image:loc>
+      <image:caption>Higienização de colchão em Teresina</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://brilhantehigienizacoes.com.br/img/s_cadeiras.webp</image:loc>
+      <image:caption>Higienização de cadeiras em Teresina</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://brilhantehigienizacoes.com.br/img/herop_a.webp</image:loc>
+      <image:caption>Cadeiras antes da higienização</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://brilhantehigienizacoes.com.br/img/herop_d.webp</image:loc>
+      <image:caption>Cadeiras depois da higienização</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://brilhantehigienizacoes.com.br/img/sofa2_a.webp</image:loc>
+      <image:caption>Sofá antes da higienização</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://brilhantehigienizacoes.com.br/img/sofa2_d.webp</image:loc>
+      <image:caption>Sofá depois da higienização</image:caption>
+    </image:image>
+  </url>
+</urlset>
